@@ -1,6 +1,7 @@
 import { mount, type Component } from "svelte";
 import "../src/design-system/theme/tokens.css";
 import "../src/design-system/theme/components.css";
+import "../src/design-system/custom/confirm-dialog/confirm-dialog.css";
 import "../src/design-system/custom/theme-toggle/theme-toggle.css";
 import "../src/app.css";
 

@@ -8,7 +8,7 @@
   import { ThemeToggle } from "../../src/design-system/custom/theme-toggle";
   import { colorScheme } from "../../lib/color-scheme";
   import CheckField from "../../lib/components/CheckField.svelte";
-  import ConfirmDialog from "../../lib/components/ConfirmDialog.svelte";
+  import { ConfirmDialog } from "../../src/design-system/custom/confirm-dialog";
   import ModeSelect from "../../components/ModeSelect.svelte";
   import { Store, type Mode, type Schedule } from "../../lib/store.svelte";
   import StatusNotice from "../../components/StatusNotice.svelte";
@@ -241,10 +241,10 @@
   {#if confirmingReset}
     <ConfirmDialog
       title="Reset all settings?"
-      message="This removes all sites and the shared schedule."
+      description="This removes all sites and the shared schedule."
       confirmLabel="Reset"
       onconfirm={reset}
-      oncancel={() => (confirmingReset = false)}
+      onclose={() => (confirmingReset = false)}
     />
   {/if}
 </Preferences>

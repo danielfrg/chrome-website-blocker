@@ -1,0 +1,10 @@
+/*
+ * ConfirmDialog: an async-aware ui-sdk AlertDialog wrapper with busy lock and inline error reporting.
+ * Reads only tokens.css. Copy this folder into an app and import confirm-dialog.css once.
+ */
+
+.ds-confirm-error {
+  margin: 0;
+  color: var(--danger);
+  font-size: var(--text-sm);
+}
